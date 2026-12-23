@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hauer豪爾｜BMW 原廠認證中古車銷售顧問</title>
+<meta name="claude:search" content="Hauer 豪爾的個人網頁，BMW 原廠認證中古車銷售顧問。可試算汽車規費與貸款月付，並連到找車、賞車影片與聯絡方式。">
+<style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",Arial; margin:0; background:#f6f7f9;}
+    .wrap{max-width:560px; margin:0 auto; padding:16px;}
+    .card{background:#fff; border-radius:16px; padding:16px; box-shadow:0 6px 20px rgba(0,0,0,.06);}
+    h1{font-size:18px; margin:0 0 10px;}
+    .muted{color:#555; font-size:13px; line-height:1.55;}
+    label{display:block; font-size:13px; margin:12px 0 6px; color:#333;}
+    input,select{width:100%; padding:12px; border-radius:12px; border:1px solid #d9dde3; font-size:16px; outline:none; box-sizing:border-box;}
+    .row{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+    .chips{display:flex; gap:10px; flex-wrap:wrap;}
+    .chip{display:flex; align-items:center; gap:8px; border:1px solid #d9dde3; border-radius:999px; padding:10px 12px; cursor:pointer; user-select:none;}
+    .chip input{width:auto; padding:0; margin:0;}
+    .result{margin-top:14px; padding:12px; background:#f2f4f7; border-radius:12px;}
+    .big{font-size:22px; font-weight:800; margin:6px 0;}
+    button{display:block; width:100%; border:0; padding:12px; border-radius:12px; font-size:16px; font-weight:800; margin-top:12px; cursor:pointer; background:#111; color:#fff;}
+    a.btn{display:block; width:100%; border:0; padding:12px; border-radius:12px; font-size:16px; font-weight:800; margin-top:12px; cursor:pointer; text-align:center; text-decoration:none; background:#06c755; color:#fff; box-sizing:border-box;}
+    .sep{height:1px; background:#edf0f4; margin:14px 0;}
+    .table{font-size:13px; color:#333; line-height:1.7;}
+    .table div{display:flex; justify-content:space-between; gap:12px;}
+    .hint{font-size:12px; color:#666; margin-top:10px;}
+    .pill{display:inline-block; padding:4px 10px; border-radius:999px; background:#eef2ff; color:#1f3a8a; font-size:12px; font-weight:700;}
+    .soft{background:#f8fafc; border:1px dashed #d9dde3; padding:10px 12px; border-radius:12px; margin-top:10px;}
+  
+.wrap{max-width:560px}
+header{background:linear-gradient(150deg,#0b1f3a,#1c4f8f);color:#fff;text-align:center;border-radius:20px;padding:28px 18px}
+header h1{font-size:26px;margin:0 0 4px}header p{font-size:14px;line-height:1.7;margin:10px 0}
+header a.btn{margin-top:14px}
+.social{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:14px}.social a{color:#fff;font-size:14px}
+.card{margin-top:14px;scroll-margin-top:60px}h2{font-size:18px;margin:0 0 10px}
+nav{position:sticky;top:0;z-index:2;background:#f6f7f9;display:flex;gap:8px;padding:10px 0}
+nav a{flex:1;text-align:center;padding:10px;border-radius:999px;background:#fff;border:1px solid #d9dde3;color:#111;text-decoration:none;font-size:14px;font-weight:700}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#111;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.tile b{display:block;font-size:15px}.tile span{font-size:12px;color:#666}
+.table span:last-child{text-align:right}
+h3{font-size:15px;margin:22px 0 10px}footer{text-align:center;font-size:12px;color:#777;padding:20px 0}
+.txt{font-size:14px;line-height:1.7}.todo{border:1px dashed #9aa6b8;border-radius:12px;background:#f8fafc;color:#667;font-size:13px;min-height:110px;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px}
+nav a{padding:10px 2px;font-size:12px}nav{gap:4px}
+body{background:#f4f5f7;padding-bottom:80px;color:#14213d}
+.card{padding:24px 18px;margin-top:18px}h2{font-size:22px;margin-bottom:14px}
+.photo{width:128px;height:128px;border-radius:50%;margin:0 auto 14px;border:2px dashed rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center;font-size:12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;font-size:12px}.facts div{background:#f4f5f7;border-radius:12px;padding:14px 4px}.facts b{display:block;font-size:22px;color:#1c4f8f}
+.card .todo{margin-top:10px}.grid .todo{margin-top:0}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s;font-size:13px}.steps li{counter-increment:s;position:relative;padding:0 0 18px 44px}.steps li b{display:block;font-size:16px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:2px;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:#1c4f8f;color:#fff;font-weight:700}
+details{border-bottom:1px solid #e6e9ee;padding:12px 0}summary{cursor:pointer;font-weight:700;font-size:14px}
+textarea{width:100%;box-sizing:border-box;margin-top:10px;border:1px solid #d9dde3;border-radius:12px;padding:10px;font:14px inherit}
+.dock{position:fixed;left:16px;right:16px;bottom:12px;max-width:528px;margin:auto;z-index:3}a.dock{width:auto}
+.tile{text-align:center;padding:18px 10px}.ico{display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin:0 auto 10px;border-radius:18px;background:#eaf1fb;color:#1c4f8f;overflow:hidden}.ico svg{width:30px;height:30px}.ico img{width:100%;height:100%;object-fit:contain}
+</style>
+</head>
+<body><div class="wrap">
+<header><div class="photo">待補<br>你的半身照</div><h1>Hauer 豪爾</h1><div>BMW 原廠認證中古車銷售顧問</div>
+<p>Yo 見面了各位～在這裡不只幫你找車，並且利用我 BMW 三年講師的經驗，用最簡單的方式幫你懂車、放心買車！</p>
+<a class="btn" href="#book">預約賞車</a>
+<div class="social"><a href="https://www.youtube.com/@hauer87" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/bmw_hauer" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61580288602417" target="_blank" rel="noopener">Facebook</a><a href="mailto:wes399@yahoo.com.tw">Email</a></div><div style="font-size:12px;opacity:.8;margin-top:6px">wes399@yahoo.com.tw</div></header><nav><a href="#trust">信任</a><a href="#check">車況</a><a href="#stories">故事</a><a href="#flow">流程</a><a href="#fee">試算</a></nav><section class="card" id="trust"><h2>為什麼可以找我</h2><div class="facts"><div><b>3 年</b>BMW 講師經驗</div><div><b>待補</b>累積交車台數</div><div><b>內湖</b>歡迎現場看車</div></div><h3>我不會做的事（草稿，請確認）</h3><ul class="txt"><li>不催你當場下訂</li><li>不隱瞞我查到的車況</li><li>不答應我做不到的事</li></ul></section><section class="card" id="check"><h2>車況怎麼把關</h2><div class="todo">待補：認證檢查項目（依公司實際流程）</div><div class="todo">待補：實際檢查照片</div><div class="todo">待補：保固範圍與不保項目</div><p class="txt"><a href="https://bps.bmw.com.tw/benefits" target="_blank" rel="noopener">查看 BMW 原廠認證中古車權益</a></p><h3>看中古車時可以自己檢查（草稿）</h3><ul class="txt"><li>保養紀錄和里程是否連貫</li><li>車身接縫、烤漆色差</li><li>地毯下、後車廂是否有水痕或鏽蝕</li><li>胎紋深度與製造週期</li><li>冷車發動的聲音與儀表警示燈</li></ul></section><section class="card" id="stories"><h2>交車故事</h2><div class="todo">待補：交車照片（需車主同意）</div><p class="txt">待補：車主想找什麼車、我怎麼幫忙、交車當天的情況。</p></section><section class="card" id="flow"><h2>找我賞車的流程</h2><ol class="steps"><li><b>LINE 詢問</b>告訴我預算和用途</li><li><b>約時間</b>我先幫你找合適的車</li><li><b>看車試駕</b>現場講解車況</li><li><b>貸款與過戶</b>費用逐項說明</li><li><b>交車與售後</b>有問題直接找我</li></ol></section><section class="card" id="about"><h2>講師經歷</h2>
+<p class="txt">我有三年 BMW 講師經驗，習慣用最簡單的方式幫你懂車。</p>
+<div class="grid"><div class="todo">待補：授課照片 1</div><div class="todo">待補：授課照片 2</div></div></section><section class="card" id="source"><h2>我的車源</h2><p class="txt">BMW 原廠認證中古車。</p><div class="todo">待補：車從哪裡來、如何檢查與認證、找車流程</div>
+<a class="btn" href="https://bps.bmw.com.tw/search?dealer=long-der" target="_blank" rel="noopener">查看目前車源</a></section><section class="card" id="faq"><h2>常見問題</h2><details><summary>里程怎麼確認是真的？</summary><p class="txt">待補：你的回答</p></details><details><summary>怎麼知道是不是事故車或泡水車？</summary><p class="txt">待補：你的回答</p></details><details><summary>舊車可以折抵嗎？</summary><p class="txt">待補：你的回答</p></details><details><summary>貸款需要準備什麼？</summary><p class="txt">待補：你的回答</p></details></section><section class="card" id="book"><h2>預約賞車</h2><label for="b1">預算</label><input id="b1" placeholder="例如 150 萬"><label for="b2">想看的車款</label><input id="b2" placeholder="例如 X3，或還沒決定"><label for="b3">主要用途</label><input id="b3" placeholder="例如通勤、家庭出遊"><label for="b4">方便時段</label><input id="b4" placeholder="例如週六下午"><button type="button" id="copy">複製訊息</button><textarea id="out" rows="6" readonly hidden></textarea><p class="hint" id="copied">複製後開啟 LINE 貼上送出。</p><a class="btn" href="https://lin.ee/CHRTxpT" target="_blank" rel="noopener">開啟 LINE</a></section><section class="card" id="yt"><h2>我的 YouTube 頻道</h2><div class="grid"><a class="tile" href="https://www.youtube.com/playlist?list=PLrZaRrybbvpLr-qY9ksG1EJvIci9BngEj" target="_blank" rel="noopener"><b>線上賞車</b><span>看實車介紹</span></a><a class="tile" href="https://youtube.com/playlist?list=PLs1KFeTQ2Vqtm8pvDRi6tjy74idsVOMmN" target="_blank" rel="noopener"><b>這我不會</b><span>用車功能教學</span></a></div>
+<a class="btn" href="https://www.youtube.com/@hauer87" target="_blank" rel="noopener">前往我的頻道</a></section><h3>貼心工具</h3><section class="card" id="fee">
+      <h2>汽車規費試算 <span class="pill">自用小客車</span></h2>
+      <div class="muted">
+        估算：使用牌照稅 + 燃料使用費 + 領牌規費（可加：選號費、標牌費）<br>
+        ※ 未計代辦手續費，會依照您選的監理站、是否代標、代選、以及各類需求而有差異。
+      </div>
+
+      <label>0｜辦理類型</label>
+      <div class="chips">
+        <label class="chip">
+          <input type="radio" name="caseType" value="new" checked>
+          新領牌 / 一般車
+        </label>
+      </div>
+
+      <div id="ccBlock">
+        <label>1｜排氣量（cc）</label>
+        <select id="cc">
+          <option value="251-500">251–500</option>
+          <option value="501-600">501–600</option>
+          <option value="601-1200">601–1200</option>
+          <option value="1201-1800" selected>1201–1800</option>
+          <option value="1801-2400">1801–2400</option>
+          <option value="2401-3000">2401–3000</option>
+          <option value="3001-3600">3001–3600</option>
+          <option value="3601-4200">3601–4200</option>
+          <option value="4201-4800">4201–4800</option>
+          <option value="4801-5400">4801–5400</option>
+          <option value="5401-6000">5401–6000</option>
+          <option value="6001-6600">6001–6600</option>
+          <option value="6601-7200">6601–7200</option>
+          <option value="7201-8000">7201–8000</option>
+          <option value="7801+">7801 以上（牌照稅用）</option>
+        </select>
+      </div>
+
+      <label>2｜燃料種類</label>
+      <select id="fuel">
+        <option value="gas" selected>汽油</option>
+        <option value="diesel">柴油</option>
+        <option value="ev">純電動</option>
+      </select>
+
+      <div id="evNote" class="soft" style="display:none;">
+        <div class="muted">
+          你選的是「純電動」。本頁會先以 <b>牌照稅/燃料費 = 0</b> 估算；若政策或車種有例外，實際以政府/監理機關最新規定為準。
+        </div>
+      </div>
+
+      <label>3｜計算期間</label>
+
+      <!-- 新領牌：整年 / 自選 -->
+      <div id="newPeriodBlock">
+        <div class="chips">
+          <label class="chip"><input type="radio" name="periodNew" value="full" checked> 整年</label>
+          <label class="chip"><input type="radio" name="periodNew" value="custom"> 自選日期</label>
+        </div>
+        <div class="row" id="dateRowNew" style="display:none;">
+          <div>
+            <label>起日</label>
+            <input id="startNew" type="date" />
+          </div>
+          <div>
+            <label>迄日</label>
+            <input id="endNew" type="date" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 保留（目前不會顯示/不影響） -->
+      <div id="transferPeriodBlock" style="display:none;">
+        <div class="muted" style="margin-top:8px;">
+          過戶/中古車建議：填「過戶日」，系統會預設算到「今年 12/31」（你也可自行調整）。
+        </div>
+        <div class="row" id="dateRowTransfer">
+          <div>
+            <label>過戶日（起日）</label>
+            <input id="startTransfer" type="date" />
+          </div>
+          <div>
+            <label>迄日（預設年底）</label>
+            <input id="endTransfer" type="date" />
+          </div>
+        </div>
+      </div>
+
+      <div class="sep"></div>
+
+      <label>4｜加選項目</label>
+      <div class="chips">
+        <label class="chip">
+          <input type="radio" name="addon" value="none" checked>
+          不加選項
+        </label>
+
+        <label class="chip">
+          <input type="radio" name="addon" value="pickno">
+          車牌選號（+2,000）
+        </label>
+
+        <label class="chip">
+          <input type="radio" name="addon" value="bid">
+          號牌競標
+        </label>
+      </div>
+
+      <div id="bidBox" class="soft" style="display:none;">
+        <label style="margin-top:0;">競標金額（元）</label>
+        <input id="bidAmount" type="number" inputmode="numeric" placeholder="自行輸入金額（例如 3,000）" />
+        <div class="hint" style="margin-top:6px;">※ 競標金額依個案不同，這裡先做加總估算</div>
+      </div>
+
+      <p id="msg" role="alert" style="color:#b00020;font-size:14px;margin:12px 0 0"></p>
+<button id="calcBtn">輸入資料，即算規費</button>
+
+      <div class="result">
+        <div class="muted">試算金額（元）</div>
+        <div class="big" id="total">—</div>
+        <div class="table" id="breakdown">—</div>
+      </div>
+
+      <div class="hint">
+        ※ 本頁為估算工具。過戶/中古車若原車主已繳、或涉及退補稅差額，實際金額會不同；我可依車籍與辦理日期幫你核對。
+      </div>
+    </section><section class="card" id="loan">
+      <h2>貸款月付試算</h2>
+
+      <label>貸款金額（元）</label>
+      <input id="principal" type="number" class="full-width" inputmode="numeric" placeholder="例如 1200000" value="1200000"/>
+
+      <div class="row">
+        <div>
+          <label>期數（月）</label>
+<select id="months">
+  <option value="12">12</option>
+  <option value="24">24</option>
+  <option value="36">36</option>
+  <option value="48">48</option>
+  <option value="60" selected>60</option>
+  <option value="72">72</option>
+  <option value="84">84</option>
+</select>
+        </div>
+        <div>
+          <label>年利率（%）</label>
+          <input id="apr" type="number" class="full-width" step="0.01" inputmode="decimal" placeholder="例如 3.99" value="3.99"/>
+        </div>
+      </div>
+
+      <div class="result">
+        <div class="muted">預估月付款（含利息）</div>
+        <div class="big" id="monthly">—</div>
+        <div class="muted" id="details">—</div>
+      </div>
+
+      <button id="recalc">輸入貸款金額，立刻看月付</button>
+
+      <!-- 把結果帶回 LINE 對話：把 YOUR_LINE_OA_ID 換成你的官方帳號 ID（含 @） -->
+      <a id="lineShare" class="btn full-width" href="#" target="_blank" rel="noopener">把結果傳給 Hauer 詢問</a>
+
+      <div class="hint">
+        ※ 此試算為估算值，實際核貸利率、手續費、設定費等以金融機構與核准條件為準。
+      </div>
+    </section><section id="more"><h3>找車與服務</h3><div class="grid"><a class="tile" href="https://bps.bmw.com.tw/search?dealer=long-der" target="_blank" rel="noopener"><i class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l1.8-4.5A2 2 0 0 1 8.7 5h6.6a2 2 0 0 1 1.9 1.5L19 11"/><rect x="3" y="11" width="18" height="6" rx="2"/><path d="M6 17v2M18 17v2M7 14h.01M17 14h.01"/></svg><img src="icons/car.png" alt="" onload="this.previousElementSibling.remove()" onerror="this.remove()"></i><b>我要找車</b><span>BMW 原廠認證中古車查詢</span></a><a class="tile" href="https://bps.bmw.com.tw/benefits" target="_blank" rel="noopener"><i class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><img src="icons/warranty.png" alt="" onload="this.previousElementSibling.remove()" onerror="this.remove()"></i><b>保固保障</b><span>原廠認證中古車權益</span></a><a class="tile" href="https://lin.ee/CHRTxpT" target="_blank" rel="noopener"><i class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M13 6.5L9.500 11H12l-1 3.500L14.500 9H12zM12 16v4M8 20h8"/></svg><img src="icons/talk.png" alt="" onload="this.previousElementSibling.remove()" onerror="this.remove()"></i><b>電動車企業客戶講座</b><span>LINE 洽詢</span></a><a class="tile" href="https://www.google.com/maps/dir//114%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E8%A1%8C%E5%96%84%E8%B7%AF48%E5%B7%B715%E8%99%9F" target="_blank" rel="noopener"><i class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.500-6-11a6 6 0 0 1 12 0c0 5.500-6 11-6 11z"/><circle cx="12" cy="10" r="2.200"/></svg><img src="icons/map.png" alt="" onload="this.previousElementSibling.remove()" onerror="this.remove()"></i><b>去哪找我</b><span>台北市內湖區行善路48巷15號</span></a></div></section><footer>Hauer 個人網頁，非 BMW 官方網站。試算結果僅供參考。</footer>
+</div>
+<script>const say=(t)=>{document.getElementById('msg').textContent=t;document.getElementById('total').textContent='—';document.getElementById('breakdown').textContent='—';};
+document.addEventListener('click',(e)=>{if(e.target.id==='calcBtn')document.getElementById('msg').textContent='';},true);</script>
+<script>(()=>{
+  const fmt = (n) => new Intl.NumberFormat('zh-Hant-TW').format(Math.round(n));
+
+  // 牌照稅（小客車 9人以下）年額：自用
+  const plateTaxSelf = {
+    "251-500":  1620,
+    "501-600":  2160,
+    "601-1200": 4320,
+    "1201-1800":7120,
+    "1801-2400":11230,
+    "2401-3000":15210,
+    "3001-4200":28220,
+    "4201-5400":46170,
+    "5401-6600":69690,
+    "6601-7800":117000,
+    "7801+":     151200
+  };
+
+  // 燃料使用費（自用/年額）
+  const fuelFeeSelf = {
+    gas: {
+      "251-500":2160,"501-600":2880,"601-1200":4320,"1201-1800":4800,"1801-2400":6180,
+      "2401-3000":7200,"3001-3600":8640,"3601-4200":9810,"4201-4800":11220,"4801-5400":12180,
+      "5401-6000":13080,"6001-6600":13950,"6601-7200":14910,"7201-8000":15720
+    },
+    diesel: {
+      "251-500":1296,"501-600":1728,"601-1200":2592,"1201-1800":2880,"1801-2400":3708,
+      "2401-3000":4320,"3001-3600":5184,"3601-4200":5886,"4201-4800":6732,"4801-5400":7308,
+      "5401-6000":7848,"6001-6600":8370,"6601-7200":8946,"7201-8000":9432
+    }
+  };
+
+  // 固定費用
+  const REG_FEE = 1250;
+  const PICKNO_FEE = 2000;
+
+  function daysBetween(a,b){
+    const ms = (new Date(b) - new Date(a));
+    return Math.max(0, Math.floor(ms / 86400000) + 1); // inclusive
+  }
+  function isLeapYear(y){ return (y%4===0 && (y%100!==0 || y%400===0)); }
+
+  function normalizeKeyForPlate(ccKey){
+    if(ccKey === "3001-3600" || ccKey === "3601-4200") return "3001-4200";
+    if(ccKey === "4201-4800" || ccKey === "4801-5400") return "4201-5400";
+    if(ccKey === "6001-6600") return "5401-6600";
+    if(ccKey === "6601-7200" || ccKey === "7201-8000") return "6601-7800";
+    return ccKey;
+  }
+
+  function getCaseType(){
+    return document.querySelector('input[name="caseType"]:checked').value; // new / transfer
+  }
+
+  function getRange(){
+    const caseType = getCaseType();
+
+    if(caseType === "new"){
+      const p = document.querySelector('input[name="periodNew"]:checked').value;
+      if(p === "full") return { mode:"full" };
+
+      const s = document.getElementById('startNew').value;
+      const e = document.getElementById('endNew').value;
+      if(!s || !e) return null;
+      return { mode:"custom", start:s, end:e };
+    }
+
+    // transfer（目前不會用到）
+    const s = document.getElementById('startTransfer').value;
+    const e = document.getElementById('endTransfer').value;
+    if(!s || !e) return null;
+    return { mode:"custom", start:s, end:e };
+  }
+
+  function proration(range){
+    if(range.mode === "full") return { factor:1, yearDays:365, days:365 };
+
+    const s = range.start;
+    const e = range.end;
+    const year = new Date(s).getFullYear();
+    const denom = isLeapYear(year) ? 366 : 365;
+    const d = daysBetween(s,e);
+    return { factor: Math.min(1, d/denom), yearDays:denom, days:d };
+  }
+
+  function setDefaultTransferDates(){
+    const now = new Date();
+    const y = now.getFullYear();
+    const mm = String(now.getMonth()+1).padStart(2,'0');
+    const dd = String(now.getDate()).padStart(2,'0');
+    const today = `${y}-${mm}-${dd}`;
+    const end = `${y}-12-31`;
+    document.getElementById('startTransfer').value = today;
+    document.getElementById('endTransfer').value = end;
+  }
+
+  function syncBlocks(){
+    const caseType = getCaseType();
+    document.getElementById('newPeriodBlock').style.display = (caseType==="new") ? "block" : "none";
+    document.getElementById('transferPeriodBlock').style.display = (caseType==="transfer") ? "block" : "none";
+    if(caseType==="transfer"){
+      if(!document.getElementById('startTransfer').value || !document.getElementById('endTransfer').value){
+        setDefaultTransferDates();
+      }
+    }
+  }
+
+  function syncNewDateRow(){
+    const checked = document.querySelector('input[name="periodNew"]:checked');
+    if (!checked) return;
+
+    const show = (checked.value === "custom");
+    const row = document.getElementById('dateRowNew');
+    if (!row) return;
+
+    row.style.display = show ? "grid" : "none";
+
+    // 自選日期時：起日=今天、迄日=今年12/31（只在空白時填）
+    if (show) {
+      const now = new Date();
+      const y = now.getFullYear();
+      const mm = String(now.getMonth() + 1).padStart(2, '0');
+      const dd = String(now.getDate()).padStart(2, '0');
+
+      const today = `${y}-${mm}-${dd}`;
+      const yearEnd = `${y}-12-31`;
+
+      const startEl = document.getElementById('startNew');
+      const endEl = document.getElementById('endNew');
+
+      if (startEl && !startEl.value) startEl.value = today;
+      if (endEl && !endEl.value) endEl.value = yearEnd;
+    }
+  }
+
+  function syncFuelUI(){
+    const fuel = document.getElementById('fuel').value;
+    const ccBlock = document.getElementById('ccBlock');
+    const ccSelect = document.getElementById('cc');
+    const evNote = document.getElementById('evNote');
+
+    if (fuel === "ev") {
+      ccSelect.disabled = true;
+      ccBlock.style.opacity = 0.5;
+      evNote.style.display = "block";
+    } else {
+      ccSelect.disabled = false;
+      ccBlock.style.opacity = 1;
+      evNote.style.display = "none";
+    }
+  }
+
+  function calc(){
+    const cc = document.getElementById('cc').value;
+    const fuel = document.getElementById('fuel').value;
+
+    const range = getRange();
+    if(!range){
+      say("請把日期填完整（起日/迄日）");
+      return;
+    }
+
+    const pr = proration(range);
+
+    const periodLabel = (range.mode==="full")
+      ? "整年"
+      : `${range.start} ～ ${range.end}（${pr.days}/${pr.yearDays} 天）`;
+
+    let plateYear = 0;
+    let fuelYear = 0;
+
+    if (fuel === "ev") {
+      plateYear = 0;
+      fuelYear = 0;
+    } else {
+      const plateKey = (cc === "7801+") ? "7801+" : normalizeKeyForPlate(cc);
+      plateYear = plateTaxSelf[plateKey] ?? 0;
+      fuelYear = (fuelFeeSelf[fuel]?.[cc]) ?? 0;
+    }
+
+    const plate = plateYear * pr.factor;
+    const fuelFee = fuelYear * pr.factor;
+
+    // 加選項目（二選一）
+    let pickno = 0;
+    let bidAmount = 0;
+
+    const addon = document.querySelector('input[name="addon"]:checked')?.value || 'none';
+
+    if (addon === 'pickno') {
+      pickno = PICKNO_FEE;
+    }
+
+    if (addon === 'bid') {
+      const bidInput = document.getElementById('bidAmount');
+      bidAmount = Number((bidInput && bidInput.value) ? bidInput.value : 0);
+
+      if (bidAmount <= 0) {
+        say("你選擇了號牌競標，請輸入競標金額");
+        return;
+      }
+    }
+
+    if (range.mode === 'custom' && range.end < range.start) { say('迄日不可早於起日'); return; }
+    const total = plate + fuelFee + REG_FEE + pickno + bidAmount;
+
+    document.getElementById('total').textContent = `NT$ ${fmt(total)}`;
+    document.getElementById('breakdown').innerHTML = `
+      <div><span>辦理類型</span><span>${getCaseType()==="new"?"新領牌/一般車":"過戶/中古車"}</span></div>
+      <div><span>燃料種類</span><span>${fuel==="gas"?"汽油":fuel==="diesel"?"柴油":"純電動"}</span></div>
+      <div><span>計算期間</span><span>${periodLabel}</span></div>
+      <div><span>使用牌照稅</span><span>NT$ ${fmt(plate)}（年額 ${fmt(plateYear)}）</span></div>
+      <div><span>燃料使用費</span><span>NT$ ${fmt(fuelFee)}（年額 ${fmt(fuelYear)}）</span></div>
+      <div><span>領牌規費</span><span>NT$ ${fmt(REG_FEE)}</span></div>
+      <div><span>車牌選號</span><span>NT$ ${fmt(pickno)}</span></div>
+      ${bidAmount > 0 ? `<div><span>號牌競標</span><span>NT$ ${fmt(bidAmount)}</span></div>` : ``}
+    ` + (cc === '7801+' && fuel !== 'ev' ? '<p class="hint">※ 此級距未計入燃料使用費，請洽 Hauer 確認。</p>' : '');
+  } // ✅ calc() 結束
+
+
+  // ✅ 事件綁定（只綁一次，放在 calc 外面）
+  document.getElementById('calcBtn').addEventListener('click', calc);
+  document.getElementById('fuel').addEventListener('change', syncFuelUI);
+
+  // ✅ 加選項目（二選一）：顯示 / 隱藏競標金額
+  document.querySelectorAll('input[name="addon"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+      const bidBox = document.getElementById('bidBox');
+      if (!bidBox) return;
+
+      bidBox.style.display =
+        (radio.value === 'bid' && radio.checked) ? 'block' : 'none';
+    });
+  });
+
+  // ✅ 初始化加選項目顯示狀態
+  (() => {
+    const checked = document.querySelector('input[name="addon"]:checked');
+    const bidBox = document.getElementById('bidBox');
+    if (!checked || !bidBox) return;
+
+    bidBox.style.display =
+      (checked.value === 'bid') ? 'block' : 'none';
+  })();
+
+  document.querySelectorAll('input[name="caseType"]').forEach(r => r.addEventListener('change', () => {
+    syncBlocks();
+    syncNewDateRow();
+  }));
+  document.querySelectorAll('input[name="periodNew"]').forEach(r => r.addEventListener('change', syncNewDateRow));
+
+  // ✅ 初始化
+  syncBlocks();
+  syncNewDateRow();
+  syncFuelUI();
+})();</script>
+<script>(()=>{
+  const fmt = (n) => new Intl.NumberFormat('zh-Hant-TW').format(Math.round(n));
+  function calcMonthly(P, months, aprPct){
+    const n = months;
+    const r = (aprPct/100)/12; // monthly rate
+    if (!isFinite(P) || P <= 0 || !isFinite(n) || n <= 0) return null;
+
+    // 0% 特例
+    if (!isFinite(r) || r <= 0) {
+      const m = P / n;
+      return { monthly:m, total:P, interest:0 };
+    }
+
+    // 本息平均攤還
+    const pow = Math.pow(1+r, n);
+    const monthly = P * r * pow / (pow - 1);
+    const total = monthly * n;
+    const interest = total - P;
+    return { monthly, total, interest };
+  }
+
+  function update(){
+    const P = Number(document.getElementById('principal').value);
+    const n = Number(document.getElementById('months').value);
+    const apr = Number(document.getElementById('apr').value);
+
+    const out = calcMonthly(P, n, apr);
+    const monthlyEl = document.getElementById('monthly');
+    const detailsEl = document.getElementById('details');
+
+    if (!out) {
+      monthlyEl.textContent = '—';
+      detailsEl.textContent = '請輸入正確金額與期數';
+      return;
+    }
+    monthlyEl.textContent = `NT$ ${fmt(out.monthly)} / 月`;
+    detailsEl.textContent = `總還款 NT$ ${fmt(out.total)}（總利息約 NT$ ${fmt(out.interest)}）`;
+
+    // 產生帶結果的 LINE 連結
+    const msg = `我剛在「汽車貸款月付款試算」算了一下：\n` +
+                `貸款金額：NT$ ${fmt(P)}\n期數：${n} 期\n年利率：${apr}%\n` +
+                `預估月付（含利息）：NT$ ${fmt(out.monthly)} / 月\n` +
+                `想請你幫我看適合的方案。`;
+
+    // ✅ 方式1：用 LINE 的 share target picker（最簡單、跨裝置）
+    const shareUrl = "https://social-plugins.line.me/lineit/share?text=" + encodeURIComponent(msg);
+
+    // ✅ 方式2：直接開你的 OA 對話（需換成你的 OA ID，例：@bmw_hauer）
+    // const oaId = "@YOUR_LINE_OA_ID";
+    // const shareUrl = "https://line.me/R/oaMessage/" + encodeURIComponent(oaId) + "/?" + encodeURIComponent(msg);
+
+    document.getElementById('lineShare').href = shareUrl;
+  }
+
+  document.getElementById('recalc').addEventListener('click', update);
+  ['principal','months','apr'].forEach(id => {
+    document.getElementById(id).addEventListener('input', update);
+    document.getElementById(id).addEventListener('change', update);
+  });
+
+  update();
+})();</script>
+<script type="module">const h=self.claude?.hot;h?.snapshot&&addEventListener('input',()=>h.snapshot(()=>[...document.querySelectorAll('input,select')].map(e=>/radio/.test(e.type)?e.checked:e.value)),true);h?.ready?.(d=>{const a=[...document.querySelectorAll('input,select')];d?.forEach?.((v,i)=>{const e=a[i];if(!e)return;if(v===true)e.click();else if(v!==false){e.value=v;e.dispatchEvent(new Event('change',{bubbles:true}))}})})</script><a class="btn dock" href="#book">預約賞車</a>
+<script>document.getElementById('copy').addEventListener('click',async()=>{const v=id=>document.getElementById(id).value.trim()||'未填',o=document.getElementById('out'),m=document.getElementById('copied');
+o.value=`Hauer 你好，我想預約賞車\n預算：${v('b1')}\n車款：${v('b2')}\n用途：${v('b3')}\n時段：${v('b4')}`;o.hidden=false;
+try{await navigator.clipboard.writeText(o.value);m.textContent='已複製，請開啟 LINE 貼上送出。'}catch{o.select();m.textContent='請長按上方文字複製，再到 LINE 貼上。'}});</script></body></html>
